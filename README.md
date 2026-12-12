@@ -1,2 +1,6 @@
-# BT_CHUONG2-C-
-Bài tập C++ chương 2
+# FIT4003 - Lap trinh co ban
+Sinh vien: Dao Duy Thuong - MSSV: 2071020175 - Lop: CNTT 20 - 04 
+
+## Tuan 2 - Viết chương trình tính toán mức tiêu thụ xăng của ô tô
+- Bai nop nop trenOBE: 2071020175_DaoDuyThuong_CNTT 20-04_T02.docx
+
